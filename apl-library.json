@@ -1,20 +1,20 @@
 {
-  "name": "rnds",
-  "package": "rnds",
-  "version": "1.0.0",
-  "title": "مكتبة rnds — مكتبة rnds للغة APL للغة APL",
-  "description": "مكتبة rnds للغة APL. كلمات عربية للغة APL تلف حزمة rnds.",
-  "entry": "rnds_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "rnds"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "rnds"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-rnds"
+ "name": "rnds",
+ "package": "rnds",
+ "version": "1.0.0",
+ "title": "مكتبة rnds للغة APL",
+ "description": "مكتبة rnds للغة APL. كلمات عربية للغة APL تلف حزمة rnds.",
+ "entry": "rnds_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "rnds"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "rnds"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-rnds"
 }
