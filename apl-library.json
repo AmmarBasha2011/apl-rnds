@@ -3,7 +3,7 @@
  "package": "rnds",
  "version": "1.0.0",
  "title": "مكتبة rnds للغة APL",
- "description": "مكتبة rnds للغة APL. كلمات عربية للغة APL تلف حزمة rnds.",
+ "description": "معرّفات النظام الصحي البرازيلي بأسماء عربية: التحقق والأكواد.",
  "entry": "rnds_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
